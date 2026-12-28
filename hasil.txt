@@ -1,0 +1,6 @@
+Halaman 1: 7 baris
+Halaman 2: 7 baris
+Halaman 3: 1 baris
+Contoh AUD: jual "12,167.18" -> 12.167,18, beli "11,766.11" -> 11.766,11
+Terbaca 15 mata uang: AUD, CHF, CNY, EUR, GBP, HKD, JPY, KRW, MYR, NZD, PHP, SAR, SEK, SGD, USD
+Terkirim ke Supabase
