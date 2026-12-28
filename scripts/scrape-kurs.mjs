@@ -216,7 +216,8 @@ try {
     .join("\n");
   await kirimTelegram(
     `✅ <b>Kurs TT Counter BRI diperbarui</b>\n${waktu} WIB\n${n} mata uang\n\n` +
-      `<pre>${"Kode".padEnd(4)} ${"Jual".padStart(11)} ${"Beli".padStart(11)}\n${tabel}</pre>`,
+      `<pre>${"Kode".padEnd(4)} ${"Jual".padStart(11)} ${"Beli".padStart(11)}\n${tabel}</pre>\n` +
+      `Page admin : <a href="https://brightvision.gilangbb1010.workers.dev/?admin">Login</a>`,
   );
 } catch (e) {
   console.error("GAGAL:", e.message);
